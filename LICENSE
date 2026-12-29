@@ -1,0 +1,29 @@
+# book.wiki 许可
+
+Copyright (c) 2026 dove325 / book.wiki
+
+## 一、原文文本（公版）
+
+本仓库引用的中华古籍与外国公版作品原文，均为公有领域：中文古籍为古人著作，世界名著为作者逝世逾 70 年、或 1930 年前出版者。
+
+本项目将这些原文以 **CC0 1.0 Universal**（公有领域奉献）释出，不主张任何权利。全文见 <https://creativecommons.org/publicdomain/zero/1.0/>。
+
+标有权利状态存疑的条目（如旧文档里的 foreign-classic 待核部分）的条目，不在 CC0 范围内；核实后要么下架，要么补齐公版依据。
+
+## 二、清单、文档与脚本
+
+本仓库中的 `README.md`、`SKILL.md`、index 类清单文件、构建与校验脚本，以 **MIT** 发布：
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## 三、第三方译文与人工校对成果
+
+本站的现代汉语/现代英语译文由机器生成 + 人工校对，**不属于本条许可范围**，默认保留权利。需要商用请联系。
+
+## 四、下架流程
+
+发现某条目的权利状态有问题，开 issue 指出书名、作者、依据。核实成立就下架，不回争。
